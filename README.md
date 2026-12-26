@@ -114,18 +114,18 @@ The current RTL does not include explicit missing-input or invalid-input detecti
 
 
 
-\## 7. Project Files
+## 7. Project Files
 
-\- RTL/digital\_controller.v
+All files are currently stored in the root directory of this repository.
 
-\- Testbench/tb\_digital\_controller.v
-
-\- Simulation\_Results/Task3\_Simulation\_Pass.png
-
-\- Simulation\_Results/Task3\_Waveform.png
-
-\- Documentation/Task3\_Validation\_Results.csv
-
+- `digital_controller.v` – RTL design
+- `tb_digital_controller.v` – Verilog testbench
+- `Task3_Simulation_Pass.png` – Simulation console evidence
+- `Task3_Waveform.png` – Simulation waveform evidence
+- `Task3_Validation_Results.csv` – Validation results
+- `practice-data (2).csv` – Supplied practice data
+- `data-dictionary (2).csv` – Supplied data dictionary
+- `validation-template (1).csv` – Supplied validation template
 
 
 \## 8. Conclusion
