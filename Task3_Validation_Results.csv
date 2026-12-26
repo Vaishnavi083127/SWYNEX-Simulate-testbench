@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,All 16 expected outputs should match,"16 tests passed, 0 errors",PASS,Task3_Simulation_Pass.png
+T02,Missing or empty input,Not specified in supplied dataset,Not tested;input validation is not implemented,NOT TESTED,Not applicable
+T03,Constraint violation,Not specified in supplied dataset,Not tested; explicit invalid-input checking is not implemented,NOT TESTED,Not applicable
